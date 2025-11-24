@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 Feliz Cumpleaños</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Música local -->
+    <audio id="musica" src="musica.mp3" preload="auto" loop></audio>
+
+
+    <!-- Decoración -->
+    <div class="decoracion">
+        <div class="estrella e1"></div>
+        <div class="estrella e2"></div>
+        <div class="estrella e3"></div>
+    </div>
+
+    <!-- Botón modo noche -->
+    <button class="modoNocheBtn" onclick="toggleModoNoche()">🌙</button>
+
+    <div class="container">
+
+        <h1 class="title">¡Feliz Cumpleaños <span id="nombre"></span>! 🎉</h1>
+
+        <!-- Pastel kawaii -->
+        <div class="cake">
+
+            <div class="candles">
+                <div class="candle"><div class="flame"></div></div>
+                <div class="candle"><div class="flame"></div></div>
+                <div class="candle"><div class="flame"></div></div>
+                <div class="candle"><div class="flame"></div></div>
+            </div>
+
+            <div class="layer piso3"></div>
+            <div class="layer piso2"></div>
+            <div class="layer piso1"></div>
+
+            <div class="cara">
+                <div class="ojos">
+                    <span class="ojito"></span>
+                    <span class="ojito"></span>
+                </div>
+                <span class="boca"></span>
+                <div class="mejillas">
+                    <span class="mejilla"></span>
+                    <span class="mejilla"></span>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="message">Te mereces todo lo bueno, lo puro y lo luminoso de esta vida… porque personas como tú no se encuentran todos los días✨</p>
+
+        <button class="btn" onclick="celebrar()">🎊 Celebrar</button>
+        <button class="btn2" onclick="abrirModal()">💌 Dedicatoria</button>
+
+        <canvas id="confettiCanvas"></canvas>
+
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2>💖 Mensaje Especial 💖</h2>
+            <p id="mensajeDedicatoria">
+                Feliz cumpleaños a la personita más extraordinaria, a esa personita que con su sola presencia hace que todo sea diferente. 
+                No tengo las palabras exactas para describir todo lo que pienso de ti, pero sí puedo decirte que me siento realmente orgulloso de ti. 
+                Eres una mujer fantástica, capaz de lograr lo imposible, y sé que en un futuro no tan lejano... serás una mujer aún más increíble de lo que ya eres. 
+                Tengo esa visión de ti, tan clara, tan luminosa… y sé que se hará realidad. Como siempre digo: tu falta de estatura la compensas con tu enorme y hermoso corazón. 
+                Eres pequeña en tamaño, pero inmensa en luz.. como una estrella que, aunque parece diminuta en el cielo, ilumina la noche entera. 
+                Eres increible, siempre estare a tu lado en cada paso que des, siempre. Eres importante y muy especial que guardo en mi corazon. 
+                Te deseo que hoy y no solamente en este dia, quiero recibas el mismo cariño que tu siempre das, porque tú mereces todo lo lindo que la vida pueda ofrecerte. 
+                Gracias por existir, amiguita... el mundo es un poquito más bonito contigo en él. 🌼
+
+                Y si la vida me diera la oportunidad de elegir nuevamente a quién conocer, a quién acompañar y a quién querer… te elegiría a ti una y mil veces, Julieta ✨💗
+            </p>
+            <button onclick="cerrarModal()" class="cerrar">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

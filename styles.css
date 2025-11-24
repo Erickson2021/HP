@@ -1,0 +1,291 @@
+/* =======================
+   BASE
+======================== */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #ffd6f6, #c4e1ff);
+    text-align: center;
+    overflow-x: hidden;
+    transition: background .4s;
+}
+
+.container {
+    max-width: 420px;
+    margin: auto;
+    padding: 20px 10px 80px;
+}
+
+.title {
+    font-size: 2rem;
+    color: #ff4fa9;
+    text-shadow: 0 0 8px white;
+    margin-bottom: 25px;
+}
+
+/* =======================
+   ESTRELLAS / DECORACIÓN
+======================== */
+.decoracion div {
+    position: fixed;
+    opacity: .7;
+    z-index: 1;
+}
+
+.estrella {
+    width: 18px;
+    height: 18px;
+    background: radial-gradient(circle, #fff, #ffe6fa);
+    border-radius: 50%;
+    animation: brillar 2s infinite alternate;
+}
+
+@keyframes brillar {
+    from { transform: scale(1); opacity: .5; }
+    to   { transform: scale(1.4); opacity: 1; }
+}
+
+/* =======================
+   PASTEL
+======================== */
+.cake {
+    width: 260px;
+    margin: auto;
+    position: relative;
+    animation: cakeFloat 3s ease-in-out infinite;
+    margin-bottom: 25px;
+    z-index: 5;
+}
+
+@keyframes cakeFloat {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+.layer {
+    width: 240px;
+    height: 80px;
+    margin: auto;
+    border-radius: 25px;
+}
+
+.piso3 { background: #ff87d6; }
+.piso2 { background: #ffafe9; margin-top: 10px; }
+.piso1 { background: #ffd2f2; margin-top: 10px; }
+
+/* =======================
+   CARITA KAWAII
+======================== */
+.cara {
+    margin-top: -75px;
+    position: relative;
+}
+
+.ojos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.ojito {
+    width: 28px;
+    height: 28px;
+    background: black;
+    border-radius: 50%;
+}
+
+.boca {
+    width: 50px;
+    height: 25px;
+    background: black;
+    border-radius: 0 0 25px 25px;
+    margin: 10px auto;
+}
+
+.mejillas {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    margin-top: -5px;
+}
+
+.mejilla {
+    width: 20px;
+    height: 12px;
+    background: #ff84c1;
+    border-radius: 50%;
+    opacity: .8;
+}
+
+/* =======================
+   VELAS (NO SE APAGAN)
+======================== */
+.candles {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: -20px;
+    z-index: 5;
+}
+
+.candle {
+    width: 18px;
+    height: 55px;
+    background: white;
+    border-radius: 8px;
+    position: relative;
+}
+
+.flame {
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(circle, #ffea00, #ff7b00);
+    border-radius: 50%;
+    margin: -20px auto 0;
+    animation: flame 0.4s infinite alternate;
+}
+
+@keyframes flame {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.25); }
+}
+
+/* =======================
+   MENSAJE
+======================== */
+.message {
+    font-size: 1.1rem;
+    color: #ff4fa9;
+    margin-top: 40px;
+    margin-bottom: 35px;
+    position: relative;
+    z-index: 10;
+}
+
+/* =======================
+   BOTONES
+======================== */
+.btn, .btn2 {
+    padding: 14px;
+    background: white;
+    width: 80%;
+    max-width: 280px;
+    border: none;
+    border-radius: 18px;
+    margin: 12px auto;
+    font-size: 1.2rem;
+    color: #ff4fa9;
+    box-shadow: 0 4px 10px #ffc3e9;
+    display: block;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.btn:hover, .btn2:hover {
+    transform: scale(1.08);
+}
+
+/* =======================
+   MODAL
+======================== */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    backdrop-filter: blur(4px);
+    z-index: 999;
+}
+
+.modal-content {
+    background: linear-gradient(135deg, #ffffff, #ffe6f7);
+    padding: 35px 25px;
+    border-radius: 25px;
+    width: 90%;
+    max-width: 380px;
+    max-height: 85vh;
+    overflow-y: auto;
+    box-shadow: 0 10px 35px rgba(255, 80, 160, 0.3);
+    animation: modalPop .45s ease;
+    color: #ff4fa9;
+    border: 2px solid #ffb7e6;
+}
+
+@keyframes modalPop {
+    0% { transform: scale(.6); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.modal-content p {
+    font-size: 1.05rem;
+    line-height: 1.55;
+    color: #444;
+    white-space: normal;
+    overflow-wrap: break-word;
+    margin-bottom: 22px;
+}
+
+/* Scroll bonito */
+.modal-content::-webkit-scrollbar {
+    width: 7px;
+}
+.modal-content::-webkit-scrollbar-thumb {
+    background: #ff9bd5;
+    border-radius: 10px;
+}
+
+/* Botón cerrar */
+.cerrar {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #ff74c8, #ffb0e6);
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(255, 100, 180, 0.4);
+    transition: .25s;
+}
+
+.cerrar:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 14px rgba(255, 100, 180, 0.6);
+}
+
+/* =======================
+   MODO NOCHE
+======================== */
+.modoNoche {
+    background: #1a1a1a;
+}
+
+.modoNoche .title,
+.modoNoche .message {
+    color: #ffe2ff;
+}
+
+.modoNocheBtn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    border: none;
+    padding: 12px;
+    background: #ffffffcc;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 9999;
+}
+
+/* =======================
+   RESPONSIVE
+======================== */
+@media (max-width:420px) {
+    .title { font-size: 1.7rem; }
+    .cake { transform: scale(.9); }
+}
